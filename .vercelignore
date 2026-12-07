@@ -1,0 +1,5 @@
+# Vercel に上げないもの（作業メモ・古いファイル・1ファイル版）
+HANDOFF.md
+archive/
+fireparty_1file.html
+.DS_Store

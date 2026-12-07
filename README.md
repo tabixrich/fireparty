@@ -18,5 +18,5 @@ python3 -m http.server 8765
 ## 公開する前に
 
 - 写真に写っている人に、掲載してよいか確認する
-- 公開先が決まったら、`index.html` の `og:image` を `https://` から始まる住所に直す
+- 公開URL：https://fireparty.vercel.app/ （予備：https://tabixrich.github.io/fireparty/ ）。main に push すると両方に自動で反映される
 - 日時・場所は今「調整中」
