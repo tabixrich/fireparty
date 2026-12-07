@@ -1,0 +1,7 @@
+.DS_Store
+archive/
+# 1ファイル版は index.html と media/ から作り直せるので保存しない
+fireparty_1file.html
+
+# 作業の引き継ぎメモ（L3・自分だけ）。公開リポジトリに入れず、このMacの中だけに置く
+HANDOFF.md
